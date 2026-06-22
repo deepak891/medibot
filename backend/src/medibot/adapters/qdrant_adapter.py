@@ -120,12 +120,14 @@ class QdrantAdapter:
                 Prefetch(
                     query=dense_embedding,
                     using="dense",
-                    limit=20
+                    limit=20,
+                    filter=role_filter
                 ),
                 Prefetch(
                     query=sparse_embedding,
                     using="sparse",
-                    limit=20
+                    limit=20,
+                    filter=role_filter
                 )
             ],
 
@@ -133,9 +135,16 @@ class QdrantAdapter:
                 fusion=Fusion.RRF
             ),
 
-            query_filter=role_filter,
             limit=limit
         )
+
+        print("\n===== RBAC DEBUG =====")
+
+        for point in results.points:
+            print(
+                point.payload.get("source_document"),
+                point.payload.get("access_roles")
+            )
 
         return results.points
 
