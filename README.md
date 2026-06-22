@@ -104,7 +104,12 @@ Access denied because the collection is restricted to Admin users.
 
 **Screenshot:**
 
-![RBAC Test 1](screenshots/rbac_test_1.png)
+
+<img width="1897" height="940" alt="image" src="https://github.com/user-attachments/assets/4404d8f8-9808-45f1-81a9-7dd7439c824f" />
+<img width="1895" height="866" alt="image" src="https://github.com/user-attachments/assets/0f2a039c-cfbb-4106-99bc-337e5b365391" />
+<img width="587" height="525" alt="image" src="https://github.com/user-attachments/assets/734f35bc-6468-4a98-9f40-b3cfd58b85ce" />
+
+
 
 ---
 
