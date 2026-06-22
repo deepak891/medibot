@@ -1,0 +1,3 @@
+COLLECTION_NAME = "mediassist"
+
+VECTOR_SIZE = 384
