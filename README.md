@@ -1,4 +1,4 @@
-# MediBot – AI Knowledge Assistant
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4735750e-197a-4619-bf9d-9568ab5b1de2" /># MediBot – AI Knowledge Assistant
 
 ## Setup Instructions
 
@@ -82,43 +82,7 @@ http://localhost:3000
 
 ## Architecture
 
-```text
-User Login
-    │
-    ▼
-JWT Authentication
-    │
-    ▼
-Role Extraction
-    │
-    ▼
-Question Router
-    │
-    ├──► Hybrid RAG
-    │        │
-    │        ▼
-    │   RBAC Metadata Filter
-    │        │
-    │        ▼
-    │   Hybrid Retrieval
-    │        │
-    │        ▼
-    │     Reranker
-    │        │
-    │        ▼
-    │       LLM
-    │
-    └──► SQL RAG
-             │
-             ▼
-      SQL Generation
-             │
-             ▼
-         SQLite DB
-             │
-             ▼
-          Response
-```
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f0ea8017-0d65-453c-8e3b-539c4f87a11b" />
 
 ---
 
