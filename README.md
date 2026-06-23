@@ -128,8 +128,12 @@ Show procurement pricing for MRI equipment.
 No accessible documents found.
 
 **Screenshot:**
+<img width="1895" height="850" alt="image" src="https://github.com/user-attachments/assets/830cdcdf-1a3c-45d0-9cc2-3bafaf949365" />
 
-![RBAC Test 2](screenshots/rbac_test_2.png)
+<img width="487" height="132" alt="image" src="https://github.com/user-attachments/assets/80b9255e-b7bc-4c91-8d74-15cb6592245f" />
+<img width="837" height="366" alt="image" src="https://github.com/user-attachments/assets/88431b39-f680-45fd-9649-aa1ca5d785ab" />
+<img width="1907" height="847" alt="image" src="https://github.com/user-attachments/assets/5975530a-0f15-4e8f-9ebc-20964f7ebb1a" />
+
 
 ---   
 
@@ -149,7 +153,8 @@ Access denied because billing collections are restricted.
 
 **Screenshot:**
 
-![RBAC Test 3](screenshots/rbac_test_3.png)
+<img width="1902" height="850" alt="image" src="https://github.com/user-attachments/assets/a05523a4-9731-4e53-9e72-7332fb35ec6a" />
+
 
 ---
 
